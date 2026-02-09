@@ -41,3 +41,17 @@ bisher 2 verschiedene kartenPanels vorhanden und implementiert
 2. spielseite - bisher noch leer ->spielPanel, "SPIEL"
 
 startButton auf der startseite funktioniert, durch das Drücken kommt man auf die c2 - das spielPanel, welches bis dato leer ist - weißer Hintergrund
+
+hoover-design des startButtons wäre ein extra feature, welches man einbauen könnte, scheint aber ziemlich kompliziert zu sein. 
+der Aufwand ist mir gerade nicht wert
+
+nächsten Schritte: 
+1. grobes Design für die Spielseite überlegen, 
+(Buttons oder Menü für neues Spiel, Spielstand zurücksetzen, 
+zurück auf das kartenPanel startseite);
+
+2. spielbrett einbauen 3x3 oder 4x4?
+
+3. kartenPanel für Spielregeln wäre auch eine option - bringt auch safe viele Zeilen Code --- maybe auf der Startseite irgendwo in der Ecke?
+
+
