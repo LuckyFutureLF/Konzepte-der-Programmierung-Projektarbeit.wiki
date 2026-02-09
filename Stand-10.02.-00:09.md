@@ -2,7 +2,7 @@ laut Copilot
 Zeichen ohne Leerzeichen: 7653
 Wörter: 575
 
-um das max aus dem Code herauszuholen habe ich für die Packages javax.swing.*; java.awt.* und java.awt.event.* statt die "aggregierte Klassen" aus der Library die einzelnen Klassen hinzugefügt.
+um das max aus dem Code herauszuholen habe ich für die Packages javax.swing.* ; java.awt.*; und java.awt.event.* statt die "aggregierte Klassen" aus der Library die einzelnen Klassen hinzugefügt.
 -> somit etwa +170 Zeilen Code
 
 diese Zeilen sind essentiell für die rounded Corners der existierenden & zukünftigen Buttons - das wurde von KI generiert, ich habe kp, was das alles bedeutet - aber es funktioniert (siehe Copilot Chat von Cat - WICHTIG)
