@@ -1,3 +1,7 @@
+laut Copilot
+Zeichen ohne Leerzeichen: 7653
+Wörter: 575
+
 um das max aus dem Code herauszuholen habe ich für die Packages javax.swing.*; java.awt.* und java.awt.event.* statt die "aggregierte Klassen" aus der Library die einzelnen Klassen hinzugefügt.
 -> somit etwa +170 Zeilen Code
 
