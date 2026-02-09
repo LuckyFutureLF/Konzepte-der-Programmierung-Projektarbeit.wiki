@@ -6,7 +6,9 @@ um das max aus dem Code herauszuholen habe ich für die Packages javax.swing.* ;
 -> somit etwa +170 Zeilen Code
 
 diese Zeilen sind essentiell für die rounded Corners der existierenden & zukünftigen Buttons - das wurde von KI generiert, ich habe kp, was das alles bedeutet - aber es funktioniert (siehe Copilot Chat von Cat - WICHTIG)
+
 //Rounded Corners für Buttons
+
     class FilledRoundedBorder extends AbstractBorder {
     private final int arc;
     private final Color fill;
